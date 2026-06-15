@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un Detalle Especial Para Ti - ¡Felicidades! 🎉</title>
+    <meta name="description" content="Un pequeño detalle virtual para felicitarte y celebrar tu nuevo logro profesional. ¡Estoy muy orgulloso de ti!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Background Particles (Hearts and Sparkles) -->
+    <div id="particles-container" aria-hidden="true"></div>
+
+
+    <!-- Main Container -->
+    <main id="app-container">
+        
+        <!-- SCREEN 1: Welcome / Touch Me -->
+        <section id="screen-welcome" class="screen-section active-screen">
+            <div class="welcome-content card-glass">
+                <div class="heart-pulse-wrapper">
+                    <div class="heart-pulse-shape"></div>
+                </div>
+                <h1 id="welcome-heading" class="main-title">Tengo un detalle para ti...</h1>
+                <p class="welcome-subtitle">Presiona el botón de abajo para descubrirlo</p>
+                <button id="btn-touch-me" class="btn-primary animate-pulse" type="button">Tócame</button>
+            </div>
+        </section>
+
+        <!-- SCREEN 2: Message & Letter -->
+        <section id="screen-message" class="screen-section hidden-screen">
+            <div class="letter-container">
+                <div class="envelope-wrapper">
+                    <div class="envelope">
+                        <div class="envelope-flap"></div>
+                        <div class="envelope-paper card-glass">
+                            <h2 class="letter-title">¡Lo lograste!</h2>
+                            <div class="letter-body">
+                                <p>Querida Mary Cielo, me gustaría felicitarte de todo corazón por haber conseguido tus <strong>prácticas preprofesionales</strong>.</p>
+                                <p>Sé lo mucho que te has esforzado, tu dedicación, tu paciencia junto con todo el talento que tienes. Esto es el comienzo de un gran trabajo lleno de experiencias y éxitos profesionales. Estoy sumamente orgulloso de ti y de ver sigues avanzando para alcanzar tus metas cariño mío de mi vida💕</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="message-footer-action">
+                    <button id="btn-go-to-gallery" class="btn-primary btn-secondary-style" type="button">Siguiente</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SCREEN 3: Editable Gallery Slider -->
+        <section id="screen-gallery" class="screen-section hidden-screen">
+            <div class="gallery-wrapper card-glass">
+                <header class="gallery-header">
+                    <h2 class="gallery-title">Mira a la gran mujer que eres &lt;3</h2>
+                </header>
+
+                <!-- Slider Container -->
+                <div class="slider-container">
+                    <button id="btn-prev" class="slider-control-btn" aria-label="Imagen anterior">
+                        <svg viewBox="0 0 24 24" fill="currentColor" class="control-icon"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                    </button>
+                    
+                    <div class="slider-track-viewport">
+                        <div id="slider-track" class="slider-track">
+                            <!-- Card 1 -->
+                            <div class="slide-card" data-index="0">
+                                <div class="card-image-wrapper">
+                                    <div class="card-image-blur-bg" style="background-image: url('images/WhatsApp Image 2026-06-10 at 10.04.50 PM.jpeg');"></div>
+                                    <img src="images/WhatsApp Image 2026-06-10 at 10.04.50 PM.jpeg" alt="Mary Cielo" class="card-image" loading="lazy">
+                                </div>
+                                <div class="card-caption-container">
+                                    <div id="caption-0" class="card-caption">
+                                        La mejor FLV del Perúú, te quiero cariñoooo :3
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 2 -->
+                            <div class="slide-card" data-index="1">
+                                <div class="card-image-wrapper">
+                                    <div class="card-image-blur-bg" style="background-image: url('images/WhatsApp Image 2026-06-10 at 10.16.02 PM.jpeg');"></div>
+                                    <img src="images/WhatsApp Image 2026-06-10 at 10.16.02 PM.jpeg" alt="Mary Cielo" class="card-image" loading="lazy">
+                                </div>
+                                <div class="card-caption-container">
+                                    <div id="caption-1" class="card-caption">
+                                        Me robé esta imagen de ig, perdón, pero eres irresistible c:.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 3 -->
+                            <div class="slide-card" data-index="2">
+                                <div class="card-image-wrapper">
+                                    <div class="card-image-blur-bg" style="background-image: url('images/WhatsApp Image 2026-06-10 at 10.16.02 PM (1).jpeg');"></div>
+                                    <img src="images/WhatsApp Image 2026-06-10 at 10.16.02 PM (1).jpeg" alt="Mary Cielo" class="card-image" loading="lazy">
+                                </div>
+                                <div class="card-caption-container">
+                                    <div id="caption-2" class="card-caption">
+                                        Me llenas de orgullo ver cómo vas alcanzando tus sueños, mi muñeca preciosa&lt;3.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 4 -->
+                            <div class="slide-card" data-index="3">
+                                <div class="card-image-wrapper">
+                                    <div class="card-image-blur-bg" style="background-image: url('images/WhatsApp Image 2026-06-14 at 9.30.33 PM.jpeg');"></div>
+                                    <img src="images/WhatsApp Image 2026-06-14 at 9.30.33 PM.jpeg" alt="Mary Cielo" class="card-image" loading="lazy">
+                                </div>
+                                <div class="card-caption-container">
+                                    <div id="caption-3" class="card-caption">
+                                        Mi vida hermosa comiendo rico en el cine junto con el chico que le gusta &lt;3.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 5 -->
+                            <div class="slide-card" data-index="4">
+                                <div class="card-image-wrapper">
+                                    <div class="card-image-blur-bg" style="background-image: url('images/WhatsApp Image 2026-06-14 at 10.05.35 PM.jpeg');"></div>
+                                    <img src="images/WhatsApp Image 2026-06-14 at 10.05.35 PM.jpeg" alt="Mary Cielo" class="card-image" loading="lazy">
+                                </div>
+                                <div class="card-caption-container">
+                                    <div id="caption-4" class="card-caption">
+                                        ¡Muchos éxitos en tus prácticas! Aquí estaré siempre para celebrar cada paso contigo. ❤️
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button id="btn-next" class="slider-control-btn" aria-label="Siguiente imagen">
+                        <svg viewBox="0 0 24 24" fill="currentColor" class="control-icon"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                    </button>
+                </div>
+
+                <!-- Slider Navigation Dots -->
+                <div id="slider-dots" class="slider-dots-container">
+                    <button class="dot active" data-slide="0" aria-label="Ir a diapositiva 1"></button>
+                    <button class="dot" data-slide="1" aria-label="Ir a diapositiva 2"></button>
+                    <button class="dot" data-slide="2" aria-label="Ir a diapositiva 3"></button>
+                    <button class="dot" data-slide="3" aria-label="Ir a diapositiva 4"></button>
+                    <button class="dot" data-slide="4" aria-label="Ir a diapositiva 5"></button>
+                </div>
+
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- JavaScript code -->
+    <script src="app.js"></script>
+</body>
+</html>
